@@ -4,7 +4,7 @@
   "message": "Tool is currently disabled.",
   "serials": {
     "USER-01": {
-      "enabled": true,
+      "enabled": false,
       "expiry_hours": 6
     },
     "USER-02": {
