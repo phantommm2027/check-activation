@@ -3,10 +3,10 @@
   "expiry_hours": 6,
   "message": "Tool is currently disabled.",
   "serials": {
-    "LUkbdkUNoaUP-rcvKgA_8FI56LQA7rBZxzM7Wqa8u3U3BPbECrtXC5EiGOICpYyz": {
+    "LUkbdkUNoaUP-rcvKgA_8FI56LQA7rBZxzM7Wqa8u3U3BPbECrtXC5EiGOIcPyYyz": {
       "enabled": true,
       "expiry_hours": 6,
-      "message": "Serial USER-01 is disabled." #sanad
+      "message": "Serial USER-01 is disabled. #sanad"
     },
     "USER-02": {
       "enabled": false,
