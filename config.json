@@ -1,15 +1,17 @@
 {
   "enabled": true,
-  "expiry_hours": 48,
+  "expiry_hours": 6,
   "message": "Tool is currently disabled.",
   "serials": {
     "USER-01": {
       "enabled": false,
-      "expiry_hours": 6
+      "expiry_hours": 6,
+      "message": "Serial USER-01 is disabled."
     },
     "USER-02": {
-      "enabled": true,
-      "expiry_hours": 24
+      "enabled": false,
+      "expiry_hours": 24,
+      "message": "Serial USER-02 has been disabled."
     }
   }
 }
