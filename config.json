@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "expiry_hours": 6,
+  "allowed_devices": [],
+  "blocked_devices": [],
+  "message": "Tool is currently disabled."
+}
