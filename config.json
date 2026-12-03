@@ -9,7 +9,7 @@
       "message": "Serial USER-01 is disabled. #sanad"
     },
     "USER-02": {
-      "enabled": false,
+      "enabled": true,
       "expiry_hours": 24,
       "message": "Serial USER-02 has been disabled."
     }
