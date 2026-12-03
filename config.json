@@ -8,7 +8,7 @@
       "expiry_hours": 6,
       "message": "Serial USER-01 is disabled. #sanad"
     },
-    "USER-02": {
+    "L7LWAY22AU28R7JR7MS4TPDGCYJREVHK": {
       "enabled": true,
       "expiry_hours": 24,
       "message": "Serial USER-02 has been disabled."
