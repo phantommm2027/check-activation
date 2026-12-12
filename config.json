@@ -22,6 +22,11 @@
       "enabled": true,
       "expiry_hours": 72,
       "message": "Serial USER-02 has been disabled."
+    },
+    "L8LWAY22AU28R7JR7MS4TPDGCYJREVHM1": {
+      "enabled": true,
+      "expiry_hours": 72,
+      "message": "Serial USER-02 has been disabled."
     }
   }
 }
